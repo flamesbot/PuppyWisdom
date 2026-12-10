@@ -65,4 +65,5 @@ export const puppyQuotes = [
   '🇪🇻🇪🇷🇾  🇩🇦🇾  🇦🇧🇴🇻🇪  🇬🇷🇴🇺🇳🇩  🇮🇸  🇦  🇬🇴🇴🇩  🇩🇦🇾,  🇷🇪🇲🇪🇲🇧🇪🇷  🇹🇭🇦🇹',
   '🄻🄸🅅🄴 🄻🄸🄵🄴, 🄳🄾🄽"🅃 🄻🄴🅃 🄻🄸🄵🄴 🄻🄸🅅🄴 🅈🄾🅄',
   '𝟔 𝟕',
+  'No matter how advanced you are you"ll always be behind',
 ];
